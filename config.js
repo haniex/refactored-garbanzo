@@ -5,5 +5,5 @@
 // your Row Level Security policies (supabase/schema.sql) allow.
 window.CLIPHUB_CONFIG = {
   SUPABASE_URL: "https://cfhcedlxkavacgxmdpis.supabase.co",
-  SUPABASE_ANON_KEY: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNmaGNlZGx4a2F2YWNneG1kcGlzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2Nzk3MTksImV4cCI6MjExMjI1NTcxOX0.IQ6dxU0a4AYmW-pyySlLNXhwcl9jwZ4XcKmumJO1k-o",
+  SUPABASE_ANON_KEY: "sb_publishable_SAJoJ2g11lD6xqkME3S3Ug_PEnEcbxE",
 };
